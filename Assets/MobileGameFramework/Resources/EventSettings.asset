@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3b9a152f184d03a41902fac101f97f51, type: 3}
+  m_Name: EventSettings
+  m_EditorClassIdentifier: Assembly-CSharp::MobileGameFramework.Services.EventSettings
+  enableEvents: 0
+  defaults: {fileID: 4900000, guid: 1038afc3043323f41adcbdf671d3a846, type: 3}
+  buttonPrefab: {fileID: 8070322174438927191, guid: c9192d3f3a366d9488ba7e4edb306558, type: 3}
+  popupPrefab: {fileID: 3230307781050056816, guid: 3805b46bb485b0441b2a83939e2c7630, type: 3}
+  items:
+  - id: potion
+    title: "\uD3EC\uC158"
+  - id: ticket
+    title: "\uD2F0\uCF13"
+  iconKeys:
+  - gift
+  - attendance
+  - stage
+  - calendar
+  - flag
+  icons:
+  - id: calendar
+    sprite: {fileID: 21300000, guid: 30d85b5412d4694429fcd405a066b0d6, type: 3}
+  - id: gift
+    sprite: {fileID: 21300000, guid: ca9acc20b3282ef4791dc3bd54e8805c, type: 3}
+  - id: flag
+    sprite: {fileID: 21300000, guid: 1e60b5218f5937345bd451c0fdb54428, type: 3}

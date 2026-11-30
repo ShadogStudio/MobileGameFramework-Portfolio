@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 04f4de58f18e2604db9ecb255fac2481, type: 3}
+  m_Name: Match3Stages
+  m_EditorClassIdentifier: Assembly-CSharp::MobileGameFramework.UI.Match3StageCatalog
+  stages:
+  - moves: 24
+    targetScore: 1000
+    colors: 6
+    seed: -1
+  - moves: 24
+    targetScore: 1150
+    colors: 6
+    seed: -1
+  - moves: 24
+    targetScore: 1300
+    colors: 6
+    seed: -1
+  - moves: 24
+    targetScore: 1450
+    colors: 6
+    seed: -1
+  - moves: 24
+    targetScore: 1600
+    colors: 6
+    seed: -1
+  - moves: 24
+    targetScore: 1750
+    colors: 6
+    seed: -1
+  - moves: 24
+    targetScore: 1900
+    colors: 6
+    seed: -1
+  - moves: 24
+    targetScore: 2050
+    colors: 6
+    seed: -1
+  - moves: 24
+    targetScore: 2200
+    colors: 6
+    seed: -1
+  - moves: 24
+    targetScore: 2350
+    colors: 6
+    seed: -1

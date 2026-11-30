@@ -1,0 +1,92 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c247b31e9871b8c4abdc733cfa559fcb, type: 3}
+  m_Name: LobbyCatalog
+  m_EditorClassIdentifier: Assembly-CSharp::MobileGameFramework.UI.LobbyCatalog
+  stageScenes:
+  - Assets/Scenes/Match3.unity
+  - Assets/Scenes/Match3.unity
+  - Assets/Scenes/Match3.unity
+  - Assets/Scenes/Match3.unity
+  - Assets/Scenes/Match3.unity
+  - Assets/Scenes/Match3.unity
+  - Assets/Scenes/Match3.unity
+  - Assets/Scenes/Match3.unity
+  - Assets/Scenes/Match3.unity
+  - Assets/Scenes/Match3.unity
+  products:
+  - id: coins_100
+    title: "\uCF54\uC778 100\uAC1C"
+    description: "\uCF54\uC778 100\uAC1C\uB97C \uBC1B\uC2B5\uB2C8\uB2E4."
+    section: coins
+    storeProductId: coins_100
+    androidStoreProductId: coins_100
+    iosStoreProductId: coins_100
+    available: 1
+    icon: {fileID: 0}
+    background: {r: 1, g: 1, b: 1, a: 1}
+    backgroundSprite: {fileID: 0}
+    badge: 
+    preview: 0
+    columnSpan: 1
+    newRow: 0
+    prefab: {fileID: 8268399254560494131, guid: a404585ae5cc41a459f52c7f6d79f939, type: 3}
+    method: 3
+    coinCost: 0
+    rewardCoins: 100
+    rewardHearts: 0
+    purchaseLimit: 0
+    cooldownSeconds: 0
+    items: []
+  sections:
+  - id: coins
+    title: "\uCF54\uC778"
+    portraitColumns: 1
+    landscapeColumns: 2
+    spacing: 16
+  rankings:
+  - id: default
+    title: "\uB7AD\uD0B9"
+    preview: 0
+    otherPrefab: {fileID: 601044817153632389, guid: efb640e7ec6a1c2498dfedc87423edab, type: 3}
+    playerPrefab: {fileID: 3108284102662715159, guid: 23a01d663e7ccd146bc05ce1c0b17148, type: 3}
+    previewPlayerId: preview-player
+    styles: []
+    entries: []
+    ownRecord:
+      rank: 0
+      playerId: 
+      nickname: 
+      score: 0
+  events:
+  - id: preview
+    title: "\uC774\uBCA4\uD2B8"
+    description: "\uC774\uBCA4\uD2B8 \uC0C1\uC138 UI \uBBF8\uB9AC\uBCF4\uAE30\uC785\uB2C8\uB2E4.
+      \uAC8C\uC784\uC758 \uC774\uBCA4\uD2B8 \uADDC\uCE59\uC744 \uC5F0\uACB0\uD55C
+      \uB4A4 \uC0AC\uC6A9\uD558\uC138\uC694."
+    period: 
+    rewards: "\uBBF8\uC124\uC815"
+    showPeriod: 1
+    showStatus: 1
+    showRewards: 1
+    icon: {fileID: 0}
+    buttonPrefab: {fileID: 8070322174438927191, guid: c9192d3f3a366d9488ba7e4edb306558, type: 3}
+    popupPrefab: {fileID: 3230307781050056816, guid: 3805b46bb485b0441b2a83939e2c7630, type: 3}
+    status: 0
+    preview: 1
+  cardPrefabs:
+  - {fileID: 8268399254560494131, guid: a404585ae5cc41a459f52c7f6d79f939, type: 3}
+  - {fileID: 2073691316978672503, guid: cc90b5435b46b7b42bd1589b56fb6f41, type: 3}
+  helpUrl: 
+  contactUrl: 
+  termsUrl: 
+  privacyUrl: 

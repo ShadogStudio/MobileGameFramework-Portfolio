@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "revision": 1,
+  "updatedAtUtc": "2026-11-28T00:00:00Z",
+  "timeZone": "Asia/Seoul",
+  "events": [
+    {
+      "eventId": "welcome-week",
+      "occurrenceId": "demo-2026",
+      "type": "attendance_7day",
+      "title": "7일 출석 선물",
+      "description": "포트폴리오 기본 이벤트",
+      "enabled": true,
+      "sortOrder": 0,
+      "startAtUtc": "2026-01-01T00:00:00Z",
+      "endAtUtc": "2030-01-01T00:00:00Z",
+      "iconKey": "attendance",
+      "targetStage": 0,
+      "rewards": [],
+      "days": [
+        {
+          "day": 1,
+          "rewards": [
+            {
+              "kind": "coins",
+              "amount": 100,
+              "itemId": ""
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "rewards": [
+            {
+              "kind": "item",
+              "amount": 2,
+              "itemId": "potion"
+            }
+          ]
+        },
+        {
+          "day": 3,
+          "rewards": [
+            {
+              "kind": "coins",
+              "amount": 300,
+              "itemId": ""
+            }
+          ]
+        },
+        {
+          "day": 4,
+          "rewards": [
+            {
+              "kind": "item",
+              "amount": 4,
+              "itemId": "potion"
+            }
+          ]
+        },
+        {
+          "day": 5,
+          "rewards": [
+            {
+              "kind": "coins",
+              "amount": 500,
+              "itemId": ""
+            }
+          ]
+        },
+        {
+          "day": 6,
+          "rewards": [
+            {
+              "kind": "item",
+              "amount": 6,
+              "itemId": "potion"
+            }
+          ]
+        },
+        {
+          "day": 7,
+          "rewards": [
+            {
+              "kind": "coins",
+              "amount": 500,
+              "itemId": ""
+            },
+            {
+              "kind": "item",
+              "amount": 1,
+              "itemId": "ticket"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "eventId": "welcome-gift",
+      "occurrenceId": "demo-2026",
+      "type": "one_time_gift",
+      "title": "환영 선물",
+      "description": "포트폴리오 기본 이벤트",
+      "enabled": true,
+      "sortOrder": 1,
+      "startAtUtc": "2026-01-01T00:00:00Z",
+      "endAtUtc": "2030-01-01T00:00:00Z",
+      "iconKey": "gift",
+      "targetStage": 0,
+      "rewards": [
+        {
+          "kind": "coins",
+          "amount": 100,
+          "itemId": ""
+        },
+        {
+          "kind": "hearts",
+          "amount": 2,
+          "itemId": ""
+        }
+      ],
+      "days": []
+    },
+    {
+      "eventId": "stage-three",
+      "occurrenceId": "demo-2026",
+      "type": "stage_milestone",
+      "title": "스테이지 3 도달",
+      "description": "포트폴리오 기본 이벤트",
+      "enabled": true,
+      "sortOrder": 2,
+      "startAtUtc": "2026-01-01T00:00:00Z",
+      "endAtUtc": "2030-01-01T00:00:00Z",
+      "iconKey": "stage",
+      "targetStage": 3,
+      "rewards": [
+        {
+          "kind": "coins",
+          "amount": 300,
+          "itemId": ""
+        },
+        {
+          "kind": "item",
+          "amount": 2,
+          "itemId": "ticket"
+        }
+      ],
+      "days": []
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 956a8f3aa43c14149b03ba162ef2ef2e, type: 3}
+  m_Name: HeartRules
+  m_EditorClassIdentifier: Assembly-CSharp::MobileGameFramework.UI.HeartRules
+  enabledHearts: 1
+  startCost: 1
+  maximum: 5
+  recover: 1
+  intervalMinutes: 30
+  recoveryAmount: 1
+  allowOverflow: 1

@@ -1,0 +1,267 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c247b31e9871b8c4abdc733cfa559fcb, type: 3}
+  m_Name: LobbyPreview
+  m_EditorClassIdentifier: Assembly-CSharp::MobileGameFramework.UI.LobbyCatalog
+  stageScenes: []
+  products:
+  - id: preview-0
+    title: "\uBB36\uC74C \uC0C1\uD488 \uC608\uC2DC"
+    description: 
+    section: sample
+    storeProductId: 
+    available: 1
+    icon: {fileID: 21300000, guid: 76b33ffb034ff8b44b5d60ae2a72ca26, type: 3}
+    background: {r: 1, g: 1, b: 1, a: 1}
+    backgroundSprite: {fileID: 0}
+    badge: "\uBBF8\uB9AC\uBCF4\uAE30"
+    preview: 1
+    columnSpan: 2
+    newRow: 0
+    prefab: {fileID: 2073691316978672503, guid: cc90b5435b46b7b42bd1589b56fb6f41, type: 3}
+    method: 0
+    coinCost: 0
+    rewardCoins: 100
+    rewardHearts: 3
+    purchaseLimit: 0
+    cooldownSeconds: 0
+    items: []
+  - id: preview-1
+    title: "\uC0C1\uD488 \uC608\uC2DC 1"
+    description: 
+    section: sample
+    storeProductId: 
+    available: 1
+    icon: {fileID: 21300000, guid: 5098b9a0d3ad40c41bac9cb7451d3c1d, type: 3}
+    background: {r: 1, g: 1, b: 1, a: 1}
+    backgroundSprite: {fileID: 0}
+    badge: 
+    preview: 1
+    columnSpan: 1
+    newRow: 0
+    prefab: {fileID: 8268399254560494131, guid: a404585ae5cc41a459f52c7f6d79f939, type: 3}
+    method: 1
+    coinCost: 0
+    rewardCoins: 100
+    rewardHearts: 0
+    purchaseLimit: 0
+    cooldownSeconds: 0
+    items: []
+  - id: preview-2
+    title: "\uC0C1\uD488 \uC608\uC2DC 2"
+    description: 
+    section: sample
+    storeProductId: 
+    available: 1
+    icon: {fileID: 21300000, guid: 5098b9a0d3ad40c41bac9cb7451d3c1d, type: 3}
+    background: {r: 1, g: 1, b: 1, a: 1}
+    backgroundSprite: {fileID: 0}
+    badge: 
+    preview: 1
+    columnSpan: 1
+    newRow: 0
+    prefab: {fileID: 8268399254560494131, guid: a404585ae5cc41a459f52c7f6d79f939, type: 3}
+    method: 2
+    coinCost: 0
+    rewardCoins: 100
+    rewardHearts: 0
+    purchaseLimit: 0
+    cooldownSeconds: 0
+    items: []
+  - id: preview-3
+    title: "\uC0C1\uD488 \uC608\uC2DC 3"
+    description: 
+    section: sample
+    storeProductId: preview-only
+    available: 1
+    icon: {fileID: 21300000, guid: 5098b9a0d3ad40c41bac9cb7451d3c1d, type: 3}
+    background: {r: 1, g: 1, b: 1, a: 1}
+    backgroundSprite: {fileID: 0}
+    badge: 
+    preview: 1
+    columnSpan: 1
+    newRow: 0
+    prefab: {fileID: 8268399254560494131, guid: a404585ae5cc41a459f52c7f6d79f939, type: 3}
+    method: 3
+    coinCost: 0
+    rewardCoins: 100
+    rewardHearts: 0
+    purchaseLimit: 0
+    cooldownSeconds: 0
+    items: []
+  - id: preview-4
+    title: "\uC0C1\uD488 \uC608\uC2DC 4"
+    description: 
+    section: sample
+    storeProductId: 
+    available: 1
+    icon: {fileID: 21300000, guid: 5098b9a0d3ad40c41bac9cb7451d3c1d, type: 3}
+    background: {r: 1, g: 1, b: 1, a: 1}
+    backgroundSprite: {fileID: 0}
+    badge: 
+    preview: 1
+    columnSpan: 1
+    newRow: 0
+    prefab: {fileID: 8268399254560494131, guid: a404585ae5cc41a459f52c7f6d79f939, type: 3}
+    method: 0
+    coinCost: 0
+    rewardCoins: 100
+    rewardHearts: 0
+    purchaseLimit: 0
+    cooldownSeconds: 0
+    items: []
+  - id: preview-5
+    title: "\uC0C1\uD488 \uC608\uC2DC 5"
+    description: 
+    section: sample
+    storeProductId: 
+    available: 1
+    icon: {fileID: 21300000, guid: 5098b9a0d3ad40c41bac9cb7451d3c1d, type: 3}
+    background: {r: 1, g: 1, b: 1, a: 1}
+    backgroundSprite: {fileID: 0}
+    badge: 
+    preview: 1
+    columnSpan: 1
+    newRow: 0
+    prefab: {fileID: 8268399254560494131, guid: a404585ae5cc41a459f52c7f6d79f939, type: 3}
+    method: 1
+    coinCost: 0
+    rewardCoins: 100
+    rewardHearts: 0
+    purchaseLimit: 0
+    cooldownSeconds: 0
+    items: []
+  - id: preview-6
+    title: "\uC0C1\uD488 \uC608\uC2DC 6"
+    description: 
+    section: sample
+    storeProductId: 
+    available: 1
+    icon: {fileID: 21300000, guid: 5098b9a0d3ad40c41bac9cb7451d3c1d, type: 3}
+    background: {r: 1, g: 1, b: 1, a: 1}
+    backgroundSprite: {fileID: 0}
+    badge: 
+    preview: 1
+    columnSpan: 1
+    newRow: 0
+    prefab: {fileID: 8268399254560494131, guid: a404585ae5cc41a459f52c7f6d79f939, type: 3}
+    method: 2
+    coinCost: 0
+    rewardCoins: 100
+    rewardHearts: 0
+    purchaseLimit: 0
+    cooldownSeconds: 0
+    items: []
+  - id: preview-7
+    title: "\uC0C1\uD488 \uC608\uC2DC 7"
+    description: 
+    section: sample
+    storeProductId: preview-only
+    available: 1
+    icon: {fileID: 21300000, guid: 5098b9a0d3ad40c41bac9cb7451d3c1d, type: 3}
+    background: {r: 1, g: 1, b: 1, a: 1}
+    backgroundSprite: {fileID: 0}
+    badge: 
+    preview: 1
+    columnSpan: 1
+    newRow: 0
+    prefab: {fileID: 8268399254560494131, guid: a404585ae5cc41a459f52c7f6d79f939, type: 3}
+    method: 3
+    coinCost: 0
+    rewardCoins: 100
+    rewardHearts: 0
+    purchaseLimit: 0
+    cooldownSeconds: 0
+    items: []
+  sections:
+  - id: sample
+    title: "\uC0C1\uC810 \uBBF8\uB9AC\uBCF4\uAE30"
+    portraitColumns: 2
+    landscapeColumns: 3
+    spacing: 16
+  rankings:
+  - id: default
+    title: "\uB7AD\uD0B9"
+    preview: 1
+    otherPrefab: {fileID: 601044817153632389, guid: efb640e7ec6a1c2498dfedc87423edab, type: 3}
+    playerPrefab: {fileID: 3108284102662715159, guid: 23a01d663e7ccd146bc05ce1c0b17148, type: 3}
+    previewPlayerId: preview-player
+    styles: []
+    entries:
+    - rank: 1
+      playerId: sample-1
+      nickname: "\uBBF8\uB9AC\uBCF4\uAE30 1"
+      score: 990
+    - rank: 2
+      playerId: sample-2
+      nickname: "\uBBF8\uB9AC\uBCF4\uAE30 2"
+      score: 980
+    - rank: 3
+      playerId: sample-3
+      nickname: "\uBBF8\uB9AC\uBCF4\uAE30 3"
+      score: 970
+    - rank: 4
+      playerId: sample-4
+      nickname: "\uBBF8\uB9AC\uBCF4\uAE30 4"
+      score: 960
+    - rank: 5
+      playerId: sample-5
+      nickname: "\uBBF8\uB9AC\uBCF4\uAE30 5"
+      score: 950
+    - rank: 6
+      playerId: sample-6
+      nickname: "\uBBF8\uB9AC\uBCF4\uAE30 6"
+      score: 940
+    - rank: 7
+      playerId: sample-7
+      nickname: "\uBBF8\uB9AC\uBCF4\uAE30 7"
+      score: 930
+    - rank: 8
+      playerId: sample-8
+      nickname: "\uBBF8\uB9AC\uBCF4\uAE30 8"
+      score: 920
+    - rank: 9
+      playerId: sample-9
+      nickname: "\uBBF8\uB9AC\uBCF4\uAE30 9"
+      score: 910
+    - rank: 10
+      playerId: sample-10
+      nickname: "\uBBF8\uB9AC\uBCF4\uAE30 10"
+      score: 900
+    ownRecord:
+      rank: 0
+      playerId: 
+      nickname: 
+      score: 0
+  events:
+  - id: preview
+    title: "\uC774\uBCA4\uD2B8"
+    description: "\uC774\uBCA4\uD2B8 \uC0C1\uC138 UI \uBBF8\uB9AC\uBCF4\uAE30\uC785\uB2C8\uB2E4.
+      \uAC8C\uC784\uC758 \uC774\uBCA4\uD2B8 \uADDC\uCE59\uC744 \uC5F0\uACB0\uD55C
+      \uB4A4 \uC0AC\uC6A9\uD558\uC138\uC694."
+    period: 
+    rewards: "\uBBF8\uC124\uC815"
+    showPeriod: 1
+    showStatus: 1
+    showRewards: 1
+    icon: {fileID: 0}
+    buttonPrefab: {fileID: 8070322174438927191, guid: c9192d3f3a366d9488ba7e4edb306558, type: 3}
+    popupPrefab: {fileID: 3230307781050056816, guid: 3805b46bb485b0441b2a83939e2c7630, type: 3}
+    status: 0
+    preview: 1
+  cardPrefabs:
+  - {fileID: 8268399254560494131, guid: a404585ae5cc41a459f52c7f6d79f939, type: 3}
+  - {fileID: 2073691316978672503, guid: cc90b5435b46b7b42bd1589b56fb6f41, type: 3}
+  helpUrl: 
+  contactUrl: 
+  termsUrl: 
+  privacyUrl: 
